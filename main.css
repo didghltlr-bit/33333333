@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+#app {
+    width: 1000px;
+    margin: 0 auto;
+
+}
+
+header,nav,footer {
+    height: 50px;
+    line-height: 50px;
+    border: 1px solid black;
+}
+
+header,footer {
+    text-align: center;
+}
+
+aside {
+    width: 100px;
+    height: 700px;
+    background-color: white;
+    float:left
+    
+}
+
+section {
+    width: 800px;
+    min-height: 700px;
+    border: 1px solid rgb(200, 200, 200);
+    float: left;
+}
+
+main {
+    overflow: hidden;
+}
+
+nav ul {
+    overflow: hidden;
+}
+
+nav li {
+    float:left;
+}
+
+ul {
+    list-style: none;
+}
+
+nav>ul>li>a {
+    display: block;
+    width: 200px;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+
+nav>ul>li>a:hover {
+    background-color: black;
+    color: white;
+}
+header {
+    letter-spacing: 1em;
+}
+header::first-letter {
+    font-size: 1.5em;
+}
